@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Produtos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="mensagem"></div>
+    <header>
+      <h1>Loja DG</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="carrinho.html">Carrinho</a>
+        <a href="login.html">Login</a>
+        <a href="pedidos.html">Pedidos</a>
+      </nav>
+    </header>
+
+    <div class="filtros">
+      <button onclick="filtrar('todos')">Todos</button>
+      <button onclick="filtrar('masculino')">Masculino</button>
+      <button onclick="filtrar('feminino')">Feminino</button>
+      <button onclick="filtrar('infantil')">Infantil</button>
+      <button onclick="filtrar('acessorio')">Acessórios</button>
+      <input type="text" id="busca" placeholder="Buscar produtos..." onkeyup="buscarProduto()">
+    </div>
+
+    <section class="produtos">
+      <div
+        class="produto"
+        data-categoria="masculino"
+        onclick="abrirProduto('Camiseta', 49.9, 'imagens/camiseta.jpg')"
+      >
+        <img src="imagens/camiseta.jpg" />
+        <h3>Camiseta</h3>
+        <p>R$ 49,90</p>
+        <button
+          class="botao-produto"
+          onclick="adicionarCarrinho('Camiseta', 49.9)"
+        >
+          Adicionar
+        </button>
+      </div>
+
+      <div
+        class="produto"
+        data-categoria="feminino"
+        onclick="abrirProduto('Calça Jeans', 59.9, 'imagens/calca.jpg')"
+      >
+        <img src="imagens/calca.jpg" />
+        <h3>Calça Jeans</h3>
+        <p>R$ 59,90</p>
+        <button
+          class="botao-produto"
+          onclick="adicionarCarrinho('Calça Jeans', 59.9)"
+        >
+          Adicionar
+        </button>
+      </div>
+
+      <div
+        class="produto"
+        data-categoria="infantil"
+        onclick="abrirProduto('Pijama', 89.9, 'imagens/pijama.jpg')"
+      >
+        <img src="imagens/pijama.jpg" />
+        <h3>Pijama</h3>
+        <p>R$ 89,90</p>
+        <button
+          class="botao-produto"
+          onclick="adicionarCarrinho('Pijama', 89.9)"
+        >
+          Adicionar
+        </button>
+      </div>
+
+      <div
+        class="produto"
+        data-categoria="acessorio"
+        onclick="abrirProduto('brinco', 7.99, 'imagens/brinco.jpg')"
+      >
+        <img src="imagens/brinco.jpg" />
+        <h3>Brinco</h3>
+        <p>R$ 7,99</p>
+        <button
+          class="botao-produto"
+          onclick="adicionarCarrinho('brinco', 7.99)"
+        >
+          Adicionar
+        </button>
+      </div>
+    </section>
+
+    <script src="js/ui.js"></script>
+    <script src="js/carrinho.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      protegerPagina();
+    </script>
+  </body>
+</html>
